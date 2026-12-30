@@ -121,13 +121,17 @@ def test_openrouter_does_not_retry_401() -> None:
 def test_log_redacts_secrets(test_settings: Settings) -> None:
     req_logger = JsonlRequestLogger(test_settings.ask_log_file, secrets=["my-top-secret"])
     req_logger.write(
-        {"msg": "Authorization: Bearer abc.def.ghi key=my-top-secret sk-or-1234567890abcdef"}
+        {
+            "msg": "Authorization: Bearer abc.def.ghi key=my-top-secret sk-or-1234567890abcdef",
+            "question": "How do I protect routes with Bearer JWT tokens?",
+        }
     )
     raw = test_settings.ask_log_file.read_text(encoding="utf-8")
     assert "my-top-secret" not in raw
     assert "abc.def.ghi" not in raw
     assert "sk-or-1234567890abcdef" not in raw
     assert "[REDACTED]" in raw
+    assert "Bearer JWT tokens" in raw
 
 
 def test_index_model_mismatch_raises_503(

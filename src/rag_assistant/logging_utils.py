@@ -10,7 +10,10 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-_BEARER_RE = re.compile(r"(Bearer\s+)[A-Za-z0-9\-._~+/]+=*", re.IGNORECASE)
+_BEARER_RE = re.compile(
+    r"(Bearer\s+)(?=[A-Za-z0-9\-._~+/=]*[\d._\-+/=]|[A-Za-z0-9\-._~+/=]{16,})[A-Za-z0-9\-._~+/]+=*",
+    re.IGNORECASE,
+)
 _SK_OR_RE = re.compile(r"sk-or-[A-Za-z0-9\-_]{10,}", re.IGNORECASE)
 
 

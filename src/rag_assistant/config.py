@@ -8,7 +8,7 @@ from typing import Literal
 from pydantic import Field, SecretStr, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-EmbedProvider = Literal["openrouter", "local", "stub"]
+EmbedProvider = Literal["openrouter", "local", "onnx", "stub"]
 LlmProvider = Literal["openrouter", "stub"]
 
 DEFAULT_REFUSAL_TEXT = "I could not find an answer to that question in the indexed documentation."

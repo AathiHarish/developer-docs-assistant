@@ -16,6 +16,7 @@ All benchmarks below were executed against the bundled 28-page `sample_docs/` (`
 | `chunk600_ov80` | 600 | 80 | 100 | 99 | 1.0000 | 1.0000 | 0.9267 | 0.2000 | 1.0000 | 2.84 / 4.92 | 0.30 | [eval_20261230T170517Z_chunk600_ov80.json](results/eval_20261230T170517Z_chunk600_ov80.json) |
 | `chunk1200_ov150` | 1200 | 150 | 100 | 91 | 1.0000 | 1.0000 | 0.9333 | 0.6000 | 1.0000 | 2.71 / 3.30 | 0.15 | [eval_20261230T170524Z_chunk1200_ov150.json](results/eval_20261230T170524Z_chunk1200_ov150.json) |
 | `chunk2000_ov250` | 2000 | 250 | 100 | 90 | 1.0000 | 1.0000 | 0.9333 | 0.6000 | 1.0000 | 3.15 / 3.95 | 0.15 | [eval_20261230T170531Z_chunk2000_ov250.json](results/eval_20261230T170531Z_chunk2000_ov250.json) |
+| `onnx_minilm_l6_v2` *(local semantic)* | 1200 | 150 | 100 | 91 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | — *(retrieval mode)* | 20.23 / 23.06 | 0.30 | [eval_20261230T174035Z_onnx_minilm_l6_v2.json](results/eval_20261230T174035Z_onnx_minilm_l6_v2.json) |
 
 ## Key Findings
 

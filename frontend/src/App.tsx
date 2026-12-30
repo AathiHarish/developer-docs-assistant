@@ -177,7 +177,6 @@ export default function App() {
   };
 
   const handleSampleClick = (sample: SamplePrompt) => {
-    setSelectedVersion(sample.version);
     void submitQuestion(sample.question, sample.version);
   };
 
@@ -360,6 +359,15 @@ export default function App() {
             </p>
           </div>
           <div className="topbar-pills">
+            {health &&
+              (health.embed_provider === "stub" || health.llm_model.startsWith("stub")) && (
+                <span
+                  className="meta-pill is-stub"
+                  title="Running offline stub mode — add OPENROUTER_API_KEY in .env for live LLM answers"
+                >
+                  Offline Stub Mode
+                </span>
+              )}
             <span className="meta-pill">
               Version: <strong>{selectedVersion ? `v${selectedVersion}` : "All"}</strong>
             </span>
@@ -471,10 +479,28 @@ export default function App() {
                             onCitationClick={(idx) => handleCitationClick(turn.id, idx)}
                           />
                         ) : (
-                          <p className="refusal-text">
-                            {turn.response.refusal_reason ??
-                              "I could not find an answer to that question in the indexed documentation."}
-                          </p>
+                          <>
+                            <p className="refusal-text">
+                              {turn.response.refusal_reason ??
+                                "I could not find an answer to that question in the indexed documentation."}
+                            </p>
+                            {turn.version && (
+                              <div className="refusal-hint">
+                                <span>Searched only v{turn.version} docs.</span>
+                                <button
+                                  type="button"
+                                  className="retry-link-btn"
+                                  disabled={submitting}
+                                  onClick={() => {
+                                    setSelectedVersion("");
+                                    void submitQuestion(turn.question, "");
+                                  }}
+                                >
+                                  Retry with All versions
+                                </button>
+                              </div>
+                            )}
+                          </>
                         )}
 
                         {turn.response.sources.length > 0 && (

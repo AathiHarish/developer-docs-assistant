@@ -184,10 +184,37 @@ class LocalSentenceTransformerEmbedder:
         return self.embed_documents([text], batch_size=1)[0]
 
 
+class OnnxLocalEmbedder:
+    """Lightweight local semantic embedder using Chroma's built-in ONNX MiniLM-L6-v2."""
+
+    provider = "onnx"
+
+    def __init__(self, model: str = "all-MiniLM-L6-v2") -> None:
+        from chromadb.utils.embedding_functions import ONNXMiniLM_L6_V2
+
+        self.model = model
+        self._ef = ONNXMiniLM_L6_V2()
+
+    def embed_documents(self, texts: list[str], batch_size: int = 32) -> list[list[float]]:
+        if not texts:
+            return []
+        vectors: list[list[float]] = []
+        for start in range(0, len(texts), batch_size):
+            batch = texts[start : start + batch_size]
+            encoded = self._ef(batch)
+            vectors.extend([[float(x) for x in row] for row in encoded])
+        return vectors
+
+    def embed_query(self, text: str) -> list[float]:
+        return self.embed_documents([text], batch_size=1)[0]
+
+
 def create_embedder(settings: Settings) -> Embedder:
     """Instantiate the configured embedding backend."""
     if settings.embed_provider == "stub":
         return StubHashEmbedder(model=settings.embed_model)
+    if settings.embed_provider == "onnx":
+        return OnnxLocalEmbedder(model=settings.embed_model)
     if settings.embed_provider == "local":
         return LocalSentenceTransformerEmbedder(model=settings.embed_model)
     api_key = settings.require_openrouter_key()
