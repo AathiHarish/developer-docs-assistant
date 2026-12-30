@@ -1,0 +1,92 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rag-assistant"
+version = "0.1.0"
+description = "Production-ready RAG Developer Docs Assistant with FastAPI, LangChain, and Chroma"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { text = "MIT" }
+dependencies = [
+    "chromadb>=1.0.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.28.0",
+    "langchain-core>=0.3.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "pyyaml>=6.0.2",
+    "typer>=0.15.0",
+    "uvicorn[standard]>=0.32.0",
+]
+
+[project.optional-dependencies]
+local-embeddings = [
+    "sentence-transformers>=3.3.0",
+]
+dev = [
+    "mypy>=1.14.0",
+    "pytest>=8.3.0",
+    "pytest-cov>=6.0.0",
+    "ruff>=0.8.0",
+    "types-PyYAML>=6.0.12",
+]
+
+[project.scripts]
+rag-assistant = "rag_assistant.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rag_assistant"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "W",
+    "F",
+    "I",
+    "B",
+    "C4",
+    "UP",
+    "SIM",
+    "RUF",
+    "S",
+]
+ignore = [
+    "S101",  # assert allowed in tests
+    "B008",  # Typer/FastAPI dependency defaults in function signatures
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**/*.py" = ["S101", "S105", "S106", "S108"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "src"
+packages = ["rag_assistant"]
+warn_unused_ignores = true
+warn_redundant_casts = true
+disallow_untyped_defs = true
+no_implicit_optional = true
+
+[[tool.mypy.overrides]]
+module = [
+    "chromadb",
+    "chromadb.*",
+    "sentence_transformers",
+    "sentence_transformers.*",
+]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q --strict-markers"
+markers = [
+    "live: tests that call external APIs (skipped by default)",
+]

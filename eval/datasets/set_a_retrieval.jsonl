@@ -1,0 +1,25 @@
+{"id":"A01","question":"How do I install NovaAPI with production server extras?","expected_url":"https://docs.novaapi.dev/getting-started","expected_section":"Installation","version":"2.1"}
+{"id":"A02","question":"How do I declare dynamic path parameters in curly braces?","expected_url":"https://docs.novaapi.dev/routing","expected_section":"Path parameters","version":"2.1"}
+{"id":"A03","question":"How do I enforce numeric bounds on query parameters?","expected_url":"https://docs.novaapi.dev/routing","expected_section":"Query parameters","version":"2.1"}
+{"id":"A04","question":"How do I disable trailing slash redirects for webhook POST clients?","expected_url":"https://docs.novaapi.dev/routing","expected_section":"Trailing slash policy","version":"2.1"}
+{"id":"A05","question":"How do I strip private fields like password_hash using response_model?","expected_url":"https://docs.novaapi.dev/validation","expected_section":"Response models","version":"2.1"}
+{"id":"A06","question":"How do I validate cross-field rules like end_date >= start_date?","expected_url":"https://docs.novaapi.dev/validation","expected_section":"Custom validators","version":"2.1"}
+{"id":"A07","question":"How do I override database dependencies during automated tests?","expected_url":"https://docs.novaapi.dev/dependencies","expected_section":"Overriding dependencies in tests","version":"2.1"}
+{"id":"A08","question":"How do I disable per-request dependency caching with use_cache?","expected_url":"https://docs.novaapi.dev/dependencies","expected_section":"Scoped caching","version":"2.1"}
+{"id":"A09","question":"Why should I prefer pure ASGI middleware for streaming responses?","expected_url":"https://docs.novaapi.dev/middleware","expected_section":"Pure ASGI middleware","version":"2.1"}
+{"id":"A10","question":"How do I protect routes with Bearer JWT tokens using HTTPBearer?","expected_url":"https://docs.novaapi.dev/authentication","expected_section":"Bearer JWT tokens","version":"2.1"}
+{"id":"A11","question":"How should I compare API key headers to avoid timing attacks?","expected_url":"https://docs.novaapi.dev/authentication","expected_section":"API key headers","version":"2.1"}
+{"id":"A12","question":"How do I enforce admin role checks using require_role?","expected_url":"https://docs.novaapi.dev/authorization","expected_section":"Role guards","version":"2.1"}
+{"id":"A13","question":"How do I register a global custom exception handler with exception_handler?","expected_url":"https://docs.novaapi.dev/error-handling","expected_section":"Custom exception handlers","version":"2.1"}
+{"id":"A14","question":"Why should API keys and secrets be typed as SecretStr?","expected_url":"https://docs.novaapi.dev/configuration","expected_section":"Environment variables","version":"2.1"}
+{"id":"A15","question":"How do I replace deprecated on_event startup and shutdown hooks?","expected_url":"https://docs.novaapi.dev/lifespan","expected_section":"Startup and shutdown","version":"2.1"}
+{"id":"A16","question":"When should I use an external queue like Celery instead of BackgroundTasks?","expected_url":"https://docs.novaapi.dev/background-tasks","expected_section":"When to use a task queue","version":"2.1"}
+{"id":"A17","question":"What headers should I set for Server-Sent Events streaming?","expected_url":"https://docs.novaapi.dev/streaming","expected_section":"Server-Sent Events","version":"2.1"}
+{"id":"A18","question":"How should I authenticate browser WebSocket connections securely?","expected_url":"https://docs.novaapi.dev/websockets","expected_section":"Authenticating WebSockets","version":"2.1"}
+{"id":"A19","question":"Why should I avoid wildcard allow_origins with allow_credentials in CORS?","expected_url":"https://docs.novaapi.dev/cors","expected_section":"Configuring CORSMiddleware","version":"2.1"}
+{"id":"A20","question":"How do I disable interactive OpenAPI docs in production?","expected_url":"https://docs.novaapi.dev/openapi","expected_section":"Disabling docs in production","version":"2.1"}
+{"id":"A21","question":"How do I run async endpoint tests with httpx AsyncClient and ASGITransport?","expected_url":"https://docs.novaapi.dev/testing","expected_section":"Async testing","version":"2.1"}
+{"id":"A22","question":"How should I size ASGI workers and graceful shutdown timeouts in deployment?","expected_url":"https://docs.novaapi.dev/deployment","expected_section":"Worker sizing","version":"2.1"}
+{"id":"A23","question":"How do I prevent duplicate records during pagination using keyset cursors?","expected_url":"https://docs.novaapi.dev/pagination","expected_section":"Cursor pagination","version":"2.1"}
+{"id":"A24","question":"How do I validate uploaded file MIME types and size limits safely?","expected_url":"https://docs.novaapi.dev/file-uploads","expected_section":"Uploading single and multiple files","version":"2.1"}
+{"id":"A25","question":"How were path parameters written in legacy NovaAPI v1.0?","expected_url":"https://docs.novaapi.dev/v1/routing","expected_section":"Legacy path parameters","version":"1.0"}

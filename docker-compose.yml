@@ -1,0 +1,22 @@
+services:
+  rag-assistant:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DOCS_DIR: /app/sample_docs
+      CHROMA_DIR: /data/chroma
+      LOGS_DIR: /data/logs
+    volumes:
+      - chroma_data:/data/chroma
+      - logs_data:/data/logs
+    restart: unless-stopped
+
+volumes:
+  chroma_data:
+  logs_data:

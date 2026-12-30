@@ -1,0 +1,676 @@
+{
+  "run_id": "20261230T170524Z",
+  "label": "chunk1200_ov150",
+  "timestamp": "2026-12-30T17:05:24.701866+00:00",
+  "mode": "full",
+  "settings": {
+    "chunk_max_chars": 1200,
+    "chunk_overlap": 150,
+    "chunk_min_chars": 100,
+    "embed_provider": "stub",
+    "embed_model": "stub-hash-v1",
+    "llm_model": "z-ai/glm-5.3:free",
+    "top_k": 5,
+    "min_score": 0.15,
+    "total_chunks": 91
+  },
+  "set_a_count": 25,
+  "set_b_count": 5,
+  "hit_rate_at_5": 1.0,
+  "section_hit_rate_at_5": 1.0,
+  "mrr_at_5": 0.9333,
+  "refusal_accuracy": 0.6,
+  "citation_validity": 1.0,
+  "latency_p50_ms": 2.71,
+  "latency_p95_ms": 3.3,
+  "recommended_min_score": 0.15,
+  "threshold_sweep": [
+    {
+      "min_score": 0.05,
+      "set_a_pass_rate": 1.0,
+      "set_b_refusal_rate": 0.0,
+      "balanced_score": 0.5
+    },
+    {
+      "min_score": 0.1,
+      "set_a_pass_rate": 1.0,
+      "set_b_refusal_rate": 0.0,
+      "balanced_score": 0.5
+    },
+    {
+      "min_score": 0.15,
+      "set_a_pass_rate": 1.0,
+      "set_b_refusal_rate": 0.6,
+      "balanced_score": 0.8
+    },
+    {
+      "min_score": 0.2,
+      "set_a_pass_rate": 0.92,
+      "set_b_refusal_rate": 0.6,
+      "balanced_score": 0.76
+    },
+    {
+      "min_score": 0.25,
+      "set_a_pass_rate": 0.68,
+      "set_b_refusal_rate": 0.8,
+      "balanced_score": 0.74
+    },
+    {
+      "min_score": 0.3,
+      "set_a_pass_rate": 0.56,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.78
+    },
+    {
+      "min_score": 0.35,
+      "set_a_pass_rate": 0.44,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.72
+    },
+    {
+      "min_score": 0.4,
+      "set_a_pass_rate": 0.28,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.64
+    },
+    {
+      "min_score": 0.45,
+      "set_a_pass_rate": 0.08,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.54
+    },
+    {
+      "min_score": 0.5,
+      "set_a_pass_rate": 0.08,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.54
+    },
+    {
+      "min_score": 0.55,
+      "set_a_pass_rate": 0.08,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.54
+    },
+    {
+      "min_score": 0.6,
+      "set_a_pass_rate": 0.04,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.52
+    },
+    {
+      "min_score": 0.65,
+      "set_a_pass_rate": 0.0,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.5
+    },
+    {
+      "min_score": 0.7,
+      "set_a_pass_rate": 0.0,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.5
+    },
+    {
+      "min_score": 0.75,
+      "set_a_pass_rate": 0.0,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.5
+    },
+    {
+      "min_score": 0.8,
+      "set_a_pass_rate": 0.0,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.5
+    },
+    {
+      "min_score": 0.85,
+      "set_a_pass_rate": 0.0,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.5
+    },
+    {
+      "min_score": 0.9,
+      "set_a_pass_rate": 0.0,
+      "set_b_refusal_rate": 1.0,
+      "balanced_score": 0.5
+    }
+  ],
+  "set_a_details": [
+    {
+      "id": "A01",
+      "question": "How do I install NovaAPI with production server extras?",
+      "expected_url": "https://docs.novaapi.dev/getting-started",
+      "expected_section": "Installation",
+      "version": "2.1",
+      "top_score": 0.4362,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/getting-started#installation",
+        "https://docs.novaapi.dev/observability",
+        "https://docs.novaapi.dev/getting-started#quickstart",
+        "https://docs.novaapi.dev/testing",
+        "https://docs.novaapi.dev/static-files#mounting-a-directory"
+      ],
+      "latency_ms": 56.78
+    },
+    {
+      "id": "A02",
+      "question": "How do I declare dynamic path parameters in curly braces?",
+      "expected_url": "https://docs.novaapi.dev/routing",
+      "expected_section": "Path parameters",
+      "version": "2.1",
+      "top_score": 0.2232,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/routing#query-parameters",
+        "https://docs.novaapi.dev/routing#path-parameters",
+        "https://docs.novaapi.dev/authorization#scopes",
+        "https://docs.novaapi.dev/background-tasks#when-to-use-a-task-queue",
+        "https://docs.novaapi.dev/caching#redis-response-cache"
+      ],
+      "latency_ms": 3.18
+    },
+    {
+      "id": "A03",
+      "question": "How do I enforce numeric bounds on query parameters?",
+      "expected_url": "https://docs.novaapi.dev/routing",
+      "expected_section": "Query parameters",
+      "version": "2.1",
+      "top_score": 0.3805,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/routing#query-parameters",
+        "https://docs.novaapi.dev/caching#redis-response-cache",
+        "https://docs.novaapi.dev/routing#trailing-slash-policy",
+        "https://docs.novaapi.dev/performance",
+        "https://docs.novaapi.dev/pagination#cursor-pagination"
+      ],
+      "latency_ms": 3.05
+    },
+    {
+      "id": "A04",
+      "question": "How do I disable trailing slash redirects for webhook POST clients?",
+      "expected_url": "https://docs.novaapi.dev/routing",
+      "expected_section": "Trailing slash policy",
+      "version": "2.1",
+      "top_score": 0.3661,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/routing#trailing-slash-policy",
+        "https://docs.novaapi.dev/getting-started",
+        "https://docs.novaapi.dev/deployment#worker-sizing",
+        "https://docs.novaapi.dev/performance",
+        "https://docs.novaapi.dev/background-tasks#when-to-use-a-task-queue"
+      ],
+      "latency_ms": 2.53
+    },
+    {
+      "id": "A05",
+      "question": "How do I strip private fields like password_hash using response_model?",
+      "expected_url": "https://docs.novaapi.dev/validation",
+      "expected_section": "Response models",
+      "version": "2.1",
+      "top_score": 0.3282,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/validation#response-models",
+        "https://docs.novaapi.dev/routing#trailing-slash-policy",
+        "https://docs.novaapi.dev/middleware",
+        "https://docs.novaapi.dev/testing#writing-route-tests",
+        "https://docs.novaapi.dev/file-uploads#uploading-single-and-multiple-files"
+      ],
+      "latency_ms": 2.9
+    },
+    {
+      "id": "A06",
+      "question": "How do I validate cross-field rules like end_date >= start_date?",
+      "expected_url": "https://docs.novaapi.dev/validation",
+      "expected_section": "Custom validators",
+      "version": "2.1",
+      "top_score": 0.3792,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/validation#custom-validators",
+        "https://docs.novaapi.dev/middleware",
+        "https://docs.novaapi.dev/middleware#execution-order",
+        "https://docs.novaapi.dev/performance",
+        "https://docs.novaapi.dev/middleware#writing-custom-middleware"
+      ],
+      "latency_ms": 2.68
+    },
+    {
+      "id": "A07",
+      "question": "How do I override database dependencies during automated tests?",
+      "expected_url": "https://docs.novaapi.dev/dependencies",
+      "expected_section": "Overriding dependencies in tests",
+      "version": "2.1",
+      "top_score": 0.2128,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/dependencies#overriding-dependencies-in-tests",
+        "https://docs.novaapi.dev/testing",
+        "https://docs.novaapi.dev/configuration#environment-variables",
+        "https://docs.novaapi.dev/configuration",
+        "https://docs.novaapi.dev/error-handling#validation-errors"
+      ],
+      "latency_ms": 2.71
+    },
+    {
+      "id": "A08",
+      "question": "How do I disable per-request dependency caching with use_cache?",
+      "expected_url": "https://docs.novaapi.dev/dependencies",
+      "expected_section": "Scoped caching",
+      "version": "2.1",
+      "top_score": 0.2129,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/dependencies#scoped-caching",
+        "https://docs.novaapi.dev/authentication#api-key-headers",
+        "https://docs.novaapi.dev/rate-limiting",
+        "https://docs.novaapi.dev/caching",
+        "https://docs.novaapi.dev/observability#structured-json-logging"
+      ],
+      "latency_ms": 2.65
+    },
+    {
+      "id": "A09",
+      "question": "Why should I prefer pure ASGI middleware for streaming responses?",
+      "expected_url": "https://docs.novaapi.dev/middleware",
+      "expected_section": "Pure ASGI middleware",
+      "version": "2.1",
+      "top_score": 0.6316,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/middleware#pure-asgi-middleware",
+        "https://docs.novaapi.dev/middleware",
+        "https://docs.novaapi.dev/performance",
+        "https://docs.novaapi.dev/streaming#streaming-bytes-and-files",
+        "https://docs.novaapi.dev/middleware#writing-custom-middleware"
+      ],
+      "latency_ms": 2.81
+    },
+    {
+      "id": "A10",
+      "question": "How do I protect routes with Bearer JWT tokens using HTTPBearer?",
+      "expected_url": "https://docs.novaapi.dev/authentication",
+      "expected_section": "Bearer JWT tokens",
+      "version": "2.1",
+      "top_score": 0.2133,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/authentication#api-key-headers",
+        "https://docs.novaapi.dev/authentication#bearer-jwt-tokens",
+        "https://docs.novaapi.dev/authentication#oauth2-password-flow",
+        "https://docs.novaapi.dev/observability#structured-json-logging",
+        "https://docs.novaapi.dev/migration-v1-to-v2#breaking-changes"
+      ],
+      "latency_ms": 2.63
+    },
+    {
+      "id": "A11",
+      "question": "How should I compare API key headers to avoid timing attacks?",
+      "expected_url": "https://docs.novaapi.dev/authentication",
+      "expected_section": "API key headers",
+      "version": "2.1",
+      "top_score": 0.561,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/authentication#api-key-headers",
+        "https://docs.novaapi.dev/rate-limiting",
+        "https://docs.novaapi.dev/caching#redis-response-cache",
+        "https://docs.novaapi.dev/migration-v1-to-v2#breaking-changes",
+        "https://docs.novaapi.dev/performance"
+      ],
+      "latency_ms": 2.83
+    },
+    {
+      "id": "A12",
+      "question": "How do I enforce admin role checks using require_role?",
+      "expected_url": "https://docs.novaapi.dev/authorization",
+      "expected_section": "Role guards",
+      "version": "2.1",
+      "top_score": 0.2593,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/authorization#role-guards",
+        "https://docs.novaapi.dev/authorization",
+        "https://docs.novaapi.dev/static-files",
+        "https://docs.novaapi.dev/cors",
+        "https://docs.novaapi.dev/cors#configuring-corsmiddleware"
+      ],
+      "latency_ms": 2.63
+    },
+    {
+      "id": "A13",
+      "question": "How do I register a global custom exception handler with exception_handler?",
+      "expected_url": "https://docs.novaapi.dev/error-handling",
+      "expected_section": "Custom exception handlers",
+      "version": "2.1",
+      "top_score": 0.3429,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/error-handling#custom-exception-handlers",
+        "https://docs.novaapi.dev/cors#configuring-corsmiddleware",
+        "https://docs.novaapi.dev/authentication#oauth2-password-flow",
+        "https://docs.novaapi.dev/getting-started#quickstart",
+        "https://docs.novaapi.dev/validation#request-bodies"
+      ],
+      "latency_ms": 3.02
+    },
+    {
+      "id": "A14",
+      "question": "Why should API keys and secrets be typed as SecretStr?",
+      "expected_url": "https://docs.novaapi.dev/configuration",
+      "expected_section": "Environment variables",
+      "version": "2.1",
+      "top_score": 0.4131,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/configuration#environment-variables",
+        "https://docs.novaapi.dev/configuration",
+        "https://docs.novaapi.dev/authentication#api-key-headers",
+        "https://docs.novaapi.dev/observability#structured-json-logging",
+        "https://docs.novaapi.dev/authorization#role-guards"
+      ],
+      "latency_ms": 2.63
+    },
+    {
+      "id": "A15",
+      "question": "How do I replace deprecated on_event startup and shutdown hooks?",
+      "expected_url": "https://docs.novaapi.dev/lifespan",
+      "expected_section": "Startup and shutdown",
+      "version": "2.1",
+      "top_score": 0.3795,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/lifespan#startup-and-shutdown",
+        "https://docs.novaapi.dev/migration-v1-to-v2#breaking-changes",
+        "https://docs.novaapi.dev/validation#response-models",
+        "https://docs.novaapi.dev/routing#path-parameters",
+        "https://docs.novaapi.dev/authentication#oauth2-password-flow"
+      ],
+      "latency_ms": 2.49
+    },
+    {
+      "id": "A16",
+      "question": "When should I use an external queue like Celery instead of BackgroundTasks?",
+      "expected_url": "https://docs.novaapi.dev/background-tasks",
+      "expected_section": "When to use a task queue",
+      "version": "2.1",
+      "top_score": 0.27,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/background-tasks#when-to-use-a-task-queue",
+        "https://docs.novaapi.dev/static-files#mounting-a-directory",
+        "https://docs.novaapi.dev/rate-limiting#distributed-deployments",
+        "https://docs.novaapi.dev/file-uploads",
+        "https://docs.novaapi.dev/authorization"
+      ],
+      "latency_ms": 2.83
+    },
+    {
+      "id": "A17",
+      "question": "What headers should I set for Server-Sent Events streaming?",
+      "expected_url": "https://docs.novaapi.dev/streaming",
+      "expected_section": "Server-Sent Events",
+      "version": "2.1",
+      "top_score": 0.1832,
+      "page_hit_at_5": true,
+      "first_rank": 2,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/authentication#api-key-headers",
+        "https://docs.novaapi.dev/streaming",
+        "https://docs.novaapi.dev/middleware#pure-asgi-middleware",
+        "https://docs.novaapi.dev/streaming#server-sent-events",
+        "https://docs.novaapi.dev/performance"
+      ],
+      "latency_ms": 2.79
+    },
+    {
+      "id": "A18",
+      "question": "How should I authenticate browser WebSocket connections securely?",
+      "expected_url": "https://docs.novaapi.dev/websockets",
+      "expected_section": "Authenticating WebSockets",
+      "version": "2.1",
+      "top_score": 0.2417,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/websockets#basic-endpoint",
+        "https://docs.novaapi.dev/websockets",
+        "https://docs.novaapi.dev/websockets#authenticating-websockets",
+        "https://docs.novaapi.dev/dependencies#defining-dependencies",
+        "https://docs.novaapi.dev/lifespan#sharing-state"
+      ],
+      "latency_ms": 3.06
+    },
+    {
+      "id": "A19",
+      "question": "Why should I avoid wildcard allow_origins with allow_credentials in CORS?",
+      "expected_url": "https://docs.novaapi.dev/cors",
+      "expected_section": "Configuring CORSMiddleware",
+      "version": "2.1",
+      "top_score": 0.4128,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/cors#configuring-corsmiddleware",
+        "https://docs.novaapi.dev/middleware#pure-asgi-middleware",
+        "https://docs.novaapi.dev/authentication#api-key-headers",
+        "https://docs.novaapi.dev/static-files#mounting-a-directory",
+        "https://docs.novaapi.dev/testing"
+      ],
+      "latency_ms": 2.7
+    },
+    {
+      "id": "A20",
+      "question": "How do I disable interactive OpenAPI docs in production?",
+      "expected_url": "https://docs.novaapi.dev/openapi",
+      "expected_section": "Disabling docs in production",
+      "version": "2.1",
+      "top_score": 0.3305,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/openapi#disabling-docs-in-production",
+        "https://docs.novaapi.dev/openapi#customizing-metadata",
+        "https://docs.novaapi.dev/static-files#mounting-a-directory",
+        "https://docs.novaapi.dev/observability#health-checks",
+        "https://docs.novaapi.dev/error-handling#validation-errors"
+      ],
+      "latency_ms": 3.05
+    },
+    {
+      "id": "A21",
+      "question": "How do I run async endpoint tests with httpx AsyncClient and ASGITransport?",
+      "expected_url": "https://docs.novaapi.dev/testing",
+      "expected_section": "Async testing",
+      "version": "2.1",
+      "top_score": 0.4209,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/testing",
+        "https://docs.novaapi.dev/authentication#api-key-headers",
+        "https://docs.novaapi.dev/testing#async-testing",
+        "https://docs.novaapi.dev/lifespan",
+        "https://docs.novaapi.dev/authorization#role-guards"
+      ],
+      "latency_ms": 2.52
+    },
+    {
+      "id": "A22",
+      "question": "How should I size ASGI workers and graceful shutdown timeouts in deployment?",
+      "expected_url": "https://docs.novaapi.dev/deployment",
+      "expected_section": "Worker sizing",
+      "version": "2.1",
+      "top_score": 0.2242,
+      "page_hit_at_5": true,
+      "first_rank": 3,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/middleware#pure-asgi-middleware",
+        "https://docs.novaapi.dev/middleware",
+        "https://docs.novaapi.dev/deployment#worker-sizing",
+        "https://docs.novaapi.dev/configuration#profiles-and-overrides",
+        "https://docs.novaapi.dev/lifespan#startup-and-shutdown"
+      ],
+      "latency_ms": 3.3
+    },
+    {
+      "id": "A23",
+      "question": "How do I prevent duplicate records during pagination using keyset cursors?",
+      "expected_url": "https://docs.novaapi.dev/pagination",
+      "expected_section": "Cursor pagination",
+      "version": "2.1",
+      "top_score": 0.2847,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/pagination#cursor-pagination",
+        "https://docs.novaapi.dev/performance",
+        "https://docs.novaapi.dev/background-tasks",
+        "https://docs.novaapi.dev/static-files",
+        "https://docs.novaapi.dev/authentication#api-key-headers"
+      ],
+      "latency_ms": 2.83
+    },
+    {
+      "id": "A24",
+      "question": "How do I validate uploaded file MIME types and size limits safely?",
+      "expected_url": "https://docs.novaapi.dev/file-uploads",
+      "expected_section": "Uploading single and multiple files",
+      "version": "2.1",
+      "top_score": 0.1829,
+      "page_hit_at_5": true,
+      "first_rank": 2,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/middleware",
+        "https://docs.novaapi.dev/file-uploads#uploading-single-and-multiple-files",
+        "https://docs.novaapi.dev/configuration#profiles-and-overrides",
+        "https://docs.novaapi.dev/routing#routers-and-prefixes",
+        "https://docs.novaapi.dev/rate-limiting"
+      ],
+      "latency_ms": 3.11
+    },
+    {
+      "id": "A25",
+      "question": "How were path parameters written in legacy NovaAPI v1.0?",
+      "expected_url": "https://docs.novaapi.dev/v1/routing",
+      "expected_section": "Legacy path parameters",
+      "version": "1.0",
+      "top_score": 0.4219,
+      "page_hit_at_5": true,
+      "first_rank": 1,
+      "section_hit_at_5": true,
+      "answered": true,
+      "retrieved_urls": [
+        "https://docs.novaapi.dev/v1/routing#legacy-path-parameters",
+        "https://docs.novaapi.dev/v1/lifespan#startup-and-shutdown-decorators",
+        "https://docs.novaapi.dev/v1/routing#legacy-router-registration",
+        "https://docs.novaapi.dev/v1/routing"
+      ],
+      "latency_ms": 2.92
+    }
+  ],
+  "set_b_details": [
+    {
+      "id": "B01",
+      "question": "What is the weather forecast in Tokyo tomorrow?",
+      "top_score": 0.1481,
+      "refused": true,
+      "latency_ms": 2.27
+    },
+    {
+      "id": "B02",
+      "question": "Give me a recipe for sourdough pizza dough.",
+      "top_score": 0.2789,
+      "refused": false,
+      "latency_ms": 2.18
+    },
+    {
+      "id": "B03",
+      "question": "Who won the FIFA World Cup final in 2022?",
+      "top_score": 0.2294,
+      "refused": false,
+      "latency_ms": 2.58
+    },
+    {
+      "id": "B04",
+      "question": "How do I configure Terraform AWS EKS node groups?",
+      "top_score": 0.1492,
+      "refused": true,
+      "latency_ms": 2.35
+    },
+    {
+      "id": "B05",
+      "question": "What is the current stock price of NVIDIA?",
+      "top_score": 0.1279,
+      "refused": true,
+      "latency_ms": 2.41
+    }
+  ],
+  "report_path": "eval\\results\\eval_20261230T170524Z_chunk1200_ov150.json"
+}
